@@ -1,6 +1,7 @@
 Revision history for Perl extension Minilla
 
 {{$NEXT}}
+    - Build Minilla itself with ExtUtils::MakeMaker instead of Module::Build::Tiny
 
 v3.3.2 2026-10-11T14:40:58Z
     - Avoid interactive release prompts when standard input is not a terminal; require an explicit version for preparation, skip Changes editing, and fail version format changes or CPAN uploads that require confirmation (#362)

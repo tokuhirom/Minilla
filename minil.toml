@@ -1,3 +1,3 @@
 name="Minilla"
-module_maker = "ModuleBuildTiny"
+module_maker = "ExtUtilsMakeMaker"
 badges = ['github-actions/test.yml', 'metacpan']
