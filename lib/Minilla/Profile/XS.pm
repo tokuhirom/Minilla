@@ -52,6 +52,17 @@ sub generate {
 1;
 __DATA__
 
+@@ cpanfile
+requires 'perl', '5.008001';
+
+on 'test' => sub {
+    requires 'Test::More', '0.98';
+};
+
+on 'develop' => sub {
+    requires 'Module::Build::Tiny', '0.035';
+};
+
 @@ t/01_simple.t
 use strict;
 use Test::More;
