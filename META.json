@@ -4,7 +4,7 @@
       "Tokuhiro Matsuno < tokuhirom@gmail.com >"
    ],
    "dynamic_config" : 0,
-   "generated_by" : "Minilla/v3.3.0",
+   "generated_by" : "Minilla/v3.3.2",
    "license" : [
       "perl_5"
    ],
@@ -115,7 +115,7 @@
          "web" : "https://github.com/tokuhirom/Minilla"
       }
    },
-   "version" : "v3.3.2",
+   "version" : "v3.3.3",
    "x_contributors" : [
       "Alex Kapranoff <alex@kapranoff.ru>",
       "Alex Kapranoff <kappa@yandex.ru>",
@@ -124,6 +124,7 @@
       "Anirvan Chatterjee <anirvan@users.noreply.github.com>",
       "Chris White <chrisw@leehayes.com>",
       "Chris White <cxwembedded@gmail.com>",
+      "Claude <noreply@anthropic.com>",
       "Dabrien 'Dabe' Murphy <dabe@parabon.com>",
       "Daisuke Maki <lestrrat+github@gmail.com>",
       "Daisuke Murase <typester@cpan.org>",
@@ -145,7 +146,6 @@
       "Klaus Eichner <klaus03@gmail.com>",
       "Manni Heumann <github@lxxi.org>",
       "Masahiro Nagano <kazeburo@gmail.com>",
-      "Masayuki Matsuki <y.songmu@gmail.com>",
       "Nathaniel Nutter <iam@nnutter.com>",
       "Oleg Gashev <oleg@gashev.net>",
       "Peter Oliver <git@mavit.org.uk>",
@@ -155,6 +155,7 @@
       "Shohei YOSHIDA <syohex@gmail.com>",
       "Shoichi Kaji <skaji@cpan.org>",
       "Shoichi Kaji <skaji@outlook.com>",
+      "Songmu <y.songmu@gmail.com>",
       "TAGOMORI Satoshi <tagomoris@gmail.com>",
       "Takumi Akiyama <t.akiym@gmail.com>",
       "Tatsuhiko Miyagawa <miyagawa@bulknews.net>",
@@ -164,6 +165,7 @@
       "Zak B. Elep <zakame@zakame.net>",
       "aereal <aereal@aereal.org>",
       "amarnus <amar@semantics3.com>",
+      "dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
       "hideo55 <hide.o.j55@gmail.com>",
       "iwata-motonori <motonori.iwata@dena.com>",
       "karupanerura <karupa@cpan.org>",
