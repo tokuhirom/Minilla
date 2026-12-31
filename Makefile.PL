@@ -59,6 +59,7 @@ my %WriteMakefileArgs = (
   "version" => 0
 }
 ,
+    test => { TESTS => "t/*.t t/cli/*.t t/filegatherer/*.t t/migrate/*.t t/module_maker/*.t t/module_maker/eumm/*.t t/module_maker/tiny/*.t t/new/*.t t/profile/*.t t/project/*.t t/release/*.t t/release_test/*.t t/work_dir/*.t" },
 );
 
 WriteMakefile(%WriteMakefileArgs);
