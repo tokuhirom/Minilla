@@ -65,6 +65,15 @@ sub _eumm_minimum_version {
     return '6.64'; # TEST_REQUIRES (and MYMETA)
 }
 
+# ExtUtils::MakeMaker runs only t/*.t by default, while run_tests() is recursive.
+sub _test_globs {
+    my ($self, $project) = @_;
+
+    my %dirs = map { m!^(t(?:/.+)?)/[^/]+\.t\z! ? ($1 => 1) : () } @{ $project->files };
+    return unless grep { $_ ne "t" } keys %dirs;
+    return join(" ", map { "$_/*.t" } sort keys %dirs);
+}
+
 sub run_tests {
     my $harness = TAP::Harness::Env->create({
         verbosity => 0,
@@ -126,6 +135,9 @@ my %WriteMakefileArgs = (
     BUILD_REQUIRES     => <?= $d->('build') ?>,
     TEST_REQUIRES      => <?= $d->('test') ?>,
     PREREQ_PM          => <?= $d->('runtime') ?>,
+? if ( defined( my $tests = $project->module_maker->_test_globs($project) ) ) {
+    test => { TESTS => <?= B::perlstring($tests) ?> },
+? }
 );
 
 WriteMakefile(%WriteMakefileArgs);
