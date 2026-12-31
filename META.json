@@ -63,6 +63,7 @@
             "Getopt::Long" : "2.36",
             "IO::Compress::Gzip" : "0",
             "JSON::PP" : "0",
+            "Module::Build::Tiny" : "0.035",
             "Module::CPANfile" : "0.9025",
             "Module::Metadata" : "1.000037",
             "Module::Runtime" : "0",
@@ -93,7 +94,6 @@
             "File::Copy::Recursive" : "0",
             "File::Temp" : "0",
             "JSON" : "0",
-            "Module::Build::Tiny" : "0.035",
             "Test::More" : "0.98",
             "Test::Output" : "0",
             "Test::Requires" : "0"

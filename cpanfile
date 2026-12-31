@@ -23,6 +23,10 @@ requires 'Module::CPANfile', '0.9025';
 requires 'Module::Metadata' => '1.000037';
 requires 'Pod::Markdown', '1.322';
 
+# minil runs Build.PL of the projects using Module::Build::Tiny, the default module_maker.
+# Older versions cannot run the generated Build.PL: https://github.com/tokuhirom/Minilla/issues/151
+requires 'Module::Build::Tiny', '0.035';
+
 # File operation
 requires 'File::pushd';
 requires 'File::Which';
@@ -68,7 +72,6 @@ on 'test' => sub {
     suggests 'Dist::Zilla';
     requires 'CPAN::Meta::Validator';
     requires 'JSON';
-    requires 'Module::Build::Tiny', 0.035; # https://github.com/tokuhirom/Minilla/issues/151
 };
 
 on 'develop' => sub {
